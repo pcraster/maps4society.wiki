@@ -1,3 +1,3 @@
 - Create a branch for each issue. Put the id of the issue in the name of the branch, eg: `issue/gh1`.
-- Keep branches local and merge them into the master branch after the issue is resolved. Use `git merge --no-ff <branch>` to merge the branch into master. This creates nice merge bubbles.
+- Keep branches local and merge them after issues are resolved. Use `git merge --no-ff <branch>` to merge a branch. This creates nice merge bubbles, which reference the number of the issue they fix.
 - Push the updated master to Github. In general, don't push topic branches to Github. Sometimes you have to, when branches can't be synchronised directly (machines can't access see each other).
